@@ -1,0 +1,206 @@
+/* =========================
+   HERO SECTION STYLES
+   ========================= */
+
+.hero {
+  position: relative;
+  height: calc(100vh - -80px); /* full screen minus navbar height */
+  padding-top: 100px;          /* start content below navbar */
+  background: url("/cricket-match-with-player.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-size: cover;   /* Shows full image */
+  background-position: center;
+  background-repeat: no-repeat;
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      rgba(2, 6, 23, 0.7),
+      rgba(2, 6, 23, 0.9)
+    );
+  }
+
+  &__content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 900px;
+    padding: 0 20px;
+    animation: fadeUp 1.2s ease forwards;
+  }
+
+  &__title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    background: linear-gradient(90deg, #00ffcc, #4facfe);
+    background-clip: text;
+-webkit-background-clip: text;
+color: transparent;
+-webkit-text-fill-color: transparent;
+
+    animation: gradientMove 4s infinite linear;
+
+    span {
+      color: #ffffff;
+      -webkit-text-fill-color: #ffffff;
+    }
+  }
+
+  &__subtitle {
+    margin-top: 20px;
+    font-size: 1.1rem;
+    color: #b3b3b3;
+    line-height: 1.6;
+    animation: fadeUp 1.5s ease forwards;
+  }
+
+  &__features {
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+
+    .feature {
+      padding: 10px 18px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 30px;
+      font-size: 0.9rem;
+      backdrop-filter: blur(8px);
+      animation: float 4s ease-in-out infinite;
+    }
+  }
+
+  &__actions {
+    margin-top: 45px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    .btn-secondary {
+      padding: 12px 28px;
+      border-radius: 30px;
+      border: 1px solid var(--primary);
+      color: var(--primary);
+      background: transparent;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: var(--primary);
+        color: #000;
+      }
+    }
+  }
+}
+
+/* =========================
+   ANIMATIONS
+   ========================= */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0%;
+  }
+  100% {
+    background-position: 200%;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+/* =========================
+   RESPONSIVE STYLES
+   ========================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .hero {
+    padding-top: 90px;
+
+    &__title {
+      font-size: 2.8rem;
+    }
+
+    &__subtitle {
+      font-size: 1rem;
+    }
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    min-height: 100vh;
+    padding-top: 110px;
+    padding-bottom: 60px;
+
+    &__content {
+      padding: 0 16px;
+    }
+
+    &__title {
+      font-size: 2.2rem;
+      line-height: 1.3;
+    }
+
+    &__subtitle {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      margin-top: 16px;
+
+      br {
+        display: none; /* remove forced line breaks */
+      }
+    }
+
+    &__features {
+      margin-top: 28px;
+      gap: 14px;
+
+      .feature {
+        font-size: 0.85rem;
+        padding: 8px 16px;
+        animation: none; /* better performance on mobile */
+      }
+    }
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .hero {
+    &__title {
+      font-size: 1.8rem;
+    }
+
+    &__features {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+}

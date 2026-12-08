@@ -1,0 +1,7 @@
+.git
+__pycache__
+*.pyc
+scraping/cache
+catboost_info
+venv
+.venv

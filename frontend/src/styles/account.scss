@@ -1,0 +1,132 @@
+/* =========================
+   ACCOUNT PAGE STYLES
+   ========================= */
+
+.account-page {
+  min-height: 100vh;
+  padding: 120px 20px;
+  background: linear-gradient(135deg, #020617, #0a0f27);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  h1 {
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    text-align: center;
+  }
+
+  .account-card {
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    label {
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    input {
+      padding: 10px 15px;
+      border-radius: 20px;
+      border: 1px solid #555;
+      background: transparent;
+      color: #fff;
+      font-size: 1rem;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px;
+      border-radius: 25px;
+      border: none;
+      background: #00ffcc;
+      font-weight: bold;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 15px rgba(0, 255, 204, 0.3);
+      }
+    }
+  }
+}
+
+/* =========================
+   RESPONSIVE STYLES
+   ========================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .account-page {
+    padding: 100px 20px;
+
+    h1 {
+      font-size: 2.2rem;
+    }
+
+    .account-card {
+      padding: 25px;
+    }
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .account-page {
+    padding: 80px 16px;
+
+    h1 {
+      font-size: 2rem;
+    }
+
+    .account-card {
+      max-width: 100%;
+      padding: 20px;
+
+      input {
+        font-size: 0.95rem;
+        padding: 8px 12px;
+      }
+
+      button {
+        font-size: 0.95rem;
+        padding: 10px;
+      }
+    }
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .account-page {
+    padding: 60px 12px;
+
+    h1 {
+      font-size: 1.8rem;
+    }
+
+    .account-card {
+      padding: 15px;
+      gap: 12px;
+
+      input {
+        font-size: 0.85rem;
+        padding: 6px 10px;
+      }
+
+      button {
+        font-size: 0.85rem;
+        padding: 8px;
+      }
+    }
+  }
+}

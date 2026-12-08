@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Player photo unavailable">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1c22"/>
+      <stop offset="1" stop-color="#0b0b0e"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0e3e7"/>
+      <stop offset="0.5" stop-color="#a9afb7"/>
+      <stop offset="1" stop-color="#5d636c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <path d="M-20 360 L420 150 L420 230 L-20 440 Z" fill="#e4112f" opacity="0.9"/>
+
+  <circle cx="200" cy="186" r="62" fill="url(#chrome)"/>
+  <path d="M60 500 C60 330 120 272 200 272 C280 272 340 330 340 500 Z" fill="url(#chrome)"/>
+</svg>

@@ -1,0 +1,98 @@
+/* ===============================
+   GLOBAL STYLES – CRICKET AI FYP
+   =============================== */
+
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* CSS RESET */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ROOT VARIABLES (Fallback if needed) */
+:root {
+  --primary: #00ffcc;
+  --bg-dark: #0b0f1a;
+  --text-light: #ffffff;
+  --text-muted: #b3b3b3;
+}
+
+/* BODY */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #0b0f1a 0%, #020617 100%);
+  color: var(--text-light);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* LINKS */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* BUTTON RESET */
+button {
+  font-family: inherit;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background: none;
+}
+
+/* INPUTS */
+input {
+  font-family: inherit;
+  outline: none;
+  border: none;
+}
+
+/* CONTAINER UTILITY */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+/* SECTION SPACING */
+.section {
+  padding: 100px 0;
+}
+
+/* COMMON BUTTON STYLE */
+.btn-primary {
+  padding: 12px 28px;
+  background: linear-gradient(135deg, #00ffcc, #00bfa6);
+  color: #000;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(0, 255, 204, 0.3);
+  }
+}
+
+/* GLASS EFFECT (Reusable) */
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* TEXT HELPERS */
+.text-center {
+  text-align: center;
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
